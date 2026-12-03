@@ -9,10 +9,6 @@ from controllers.user_datastore import user_datastore
 from controllers.celery_app import celery_init_app
 from controllers.cache import cache
 
-
-
-
-
 def create_app():
     app = Flask(__name__)
 
