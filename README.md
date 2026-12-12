@@ -595,6 +595,7 @@ CareerLink was developed as an academic full-stack project to explore:
 
 ## Author
 
+
 **Bhushan Dattatray Sonawane**
 
 - Program: BS Degree in Data Science and Applications
